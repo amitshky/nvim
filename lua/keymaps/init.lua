@@ -14,6 +14,7 @@ vim.keymap.set('i', '<C-h>', '<C-w>')  -- emulate Ctrl+Backspace
 vim.keymap.set('i', '<C-BS>', '<C-w>') -- emulate Ctrl+Backspace; works for some terminals (eg: `foot`)
 vim.keymap.set({ 'n', 'v' }, 'U', '<C-r>')
 vim.keymap.set({ 'n', 'v' }, '<C-r>', '<U>')
+vim.keymap.set('n', '<C-l>', '<cmd>edit<cr>')
 
 -- terminal mode
 vim.keymap.set('t', 'jk', '<C-\\><C-n>') -- switch to normal mode
@@ -46,12 +47,12 @@ vim.keymap.set('n', 'j', "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = tr
 vim.keymap.set('n', 'k', "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
 
 -- move line/s
-vim.keymap.set('i', '<C-j>', '<esc>:m .+1<cr>==gi')
-vim.keymap.set('i', '<C-k>', '<esc>:m .-2<cr>==gi')
-vim.keymap.set('n', '<C-j>', '<esc>:m .+1<cr>==')
-vim.keymap.set('n', '<C-k>', '<esc>:m .-2<cr>==')
-vim.keymap.set('v', '<C-j>', ":m '>+1<cr>gv-gv")
-vim.keymap.set('v', '<C-k>', ":m '<-2<cr>gv-gv")
+vim.keymap.set('i', '<M-j>', '<esc>:m .+1<cr>==gi')
+vim.keymap.set('i', '<M-k>', '<esc>:m .-2<cr>==gi')
+vim.keymap.set('n', '<M-j>', '<esc>:m .+1<cr>==')
+vim.keymap.set('n', '<M-k>', '<esc>:m .-2<cr>==')
+vim.keymap.set('v', '<M-j>', ":m '>+1<cr>gv-gv")
+vim.keymap.set('v', '<M-k>', ":m '<-2<cr>gv-gv")
 
 -- indentation
 -- vim.keymap.set('n', '>', '<cmd>><cr>')

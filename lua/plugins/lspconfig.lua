@@ -26,7 +26,7 @@ return {
                 "--completion-style=detailed",
                 "--function-arg-placeholders=0",
                 "--fallback-style=llvm",
-                "--log=verbose"
+                "--log=verbose",
               },
             })
 
